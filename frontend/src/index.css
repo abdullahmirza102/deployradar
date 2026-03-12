@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-radar-bg text-radar-text font-sans;
+  background-image: theme('backgroundImage.mesh');
+  min-height: 100vh;
+}
+
+* {
+  scrollbar-color: #22345f #0d1324;
+}
+
+.card {
+  @apply rounded-xl border border-[#27365f] bg-radar-panel/80 backdrop-blur-sm;
+}
+
+.kpi-number {
+  @apply text-3xl font-semibold tracking-tight;
+}
